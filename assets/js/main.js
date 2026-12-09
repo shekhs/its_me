@@ -26,11 +26,20 @@
           setTimeout(function() {
             $("section").removeClass('section-show');
             $(hash).addClass('section-show');
-
+            if (hash === '#about') {
+              $('.progress .progress-bar').each(function() {
+                $(this).css("width", $(this).attr("aria-valuenow") + '%');
+              });
+            }
           }, 350);
         } else {
           $("section").removeClass('section-show');
           $(hash).addClass('section-show');
+          if (hash === '#about') {
+            $('.progress .progress-bar').each(function() {
+              $(this).css("width", $(this).attr("aria-valuenow") + '%');
+            });
+          }
         }
 
         $('html, body').animate({
