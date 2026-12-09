@@ -1088,6 +1088,95 @@ section .container {
   color: #fff;
 }
 
+/*--------------------------------------------------------------
+# Portfolio Upgrades (Hero Card, Project Cards & Skill Badges)
+--------------------------------------------------------------*/
+#header .hero-card {
+  background: rgba(8, 12, 16, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  padding: 44px 48px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+#header.header-top .hero-card {
+  background: transparent;
+  backdrop-filter: none;
+  border: none;
+  border-radius: 0;
+  padding: 0 15px;
+  box-shadow: none;
+}
+
+.hero-sub {
+  margin-top: 12px;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 680px;
+  line-height: 1.55;
+}
+
+#header.header-top .hero-sub {
+  display: none;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.skill-tag {
+  background: rgba(24, 210, 110, 0.14);
+  border: 1px solid rgba(24, 210, 110, 0.35);
+  color: #e6fff2;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(24, 210, 110, 0.55);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.project-card h4 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.82);
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.project-meta {
+  font-size: 12px;
+  color: #18d26e;
+  font-weight: 600;
+}
+
+
 
 
 
