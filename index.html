@@ -10,698 +10,645 @@
   <meta content="AI Manager, Data Scientist, GenAI, RAG, LLM, Milvus, PyTorch, Walmart, ML Consultant, Shushank Shekhar" name="keywords">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon" rel="icon">
-  <link href="assets/img/apple-touch-icon" rel="apple-touch-icon">
+  <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml">
+  <link href="assets/img/favicon.svg" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@500;600;700&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-  <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
-  <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
 
-  <!-- Template Main CSS File -->
+  <!-- Main CSS -->
   <link href="assets/css/style.css" rel="stylesheet">
-
-
 </head>
 
 <body>
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- ======= Header ======= -->
-  <header id="header" class="header-tops">
-    <div class="container hero-card">
-      <h1><a href="#header">Shushank Shekhar</a></h1>
-      <h2><span>AI Manager</span> &amp; Data Scientist &middot; GenAI &amp; ML Consultant</h2>
-      <p class="hero-sub">Leading enterprise AI delivery at Walmart (~6 years experience) across 8M+ document RAG platforms, fine-tuned LLMs, NLP classification, demand forecasting, causal inference, and dynamic pricing.</p>
+  <!-- Sticky Top Navigation -->
+  <header id="top-nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-logo">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Shushank Shekhar
+      </a>
 
-      <nav class="nav-menu d-none d-lg-block">
+      <nav class="nav-menu" aria-label="Primary Navigation">
         <ul>
-          <li class="active"><a href="#header">Home</a></li>
+          <li class="active"><a href="#hero">Home</a></li>
           <li><a href="#about">About</a></li>
-          <li><a href="#resume">Resume</a></li>
+          <li><a href="#resume">Experience</a></li>
           <li><a href="#projects">Projects</a></li>
           <li><a href="#certifications">Certifications</a></li>
-          <li><a href="#passion">Passion</a></li>
+          <li><a href="#passion">Beyond Work</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-      </nav><!-- .nav-menu -->
+      </nav>
 
-      <div class="social-links">
-        <a href="https://github.com/shekhs" target="_blank" rel="noopener noreferrer" class="github" title="GitHub"><i class="icofont-github"></i></a>
-        <a href="https://www.linkedin.com/in/mrss/" target="_blank" rel="noopener noreferrer" class="linkedin" title="LinkedIn"><i class="icofont-linkedin"></i></a>
-        <a href="mailto:shushank.ss@gmail.com" class="email" title="Email"><i class="icofont-envelope"></i></a>
+      <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="icofont-navigation-menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <ul>
+      <li class="active"><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#resume">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#passion">Beyond Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Right-Side Vertical Scroll Spy Dots -->
+  <aside class="scroll-dots" aria-label="Section Quick Jump">
+    <button type="button" class="scroll-dot active" data-target="hero" aria-label="Home">
+      <span class="scroll-dot-label">Home</span>
+    </button>
+    <button type="button" class="scroll-dot" data-target="about" aria-label="About">
+      <span class="scroll-dot-label">About</span>
+    </button>
+    <button type="button" class="scroll-dot" data-target="resume" aria-label="Experience">
+      <span class="scroll-dot-label">Experience</span>
+    </button>
+    <button type="button" class="scroll-dot" data-target="projects" aria-label="Projects">
+      <span class="scroll-dot-label">Projects</span>
+    </button>
+    <button type="button" class="scroll-dot" data-target="certifications" aria-label="Certifications">
+      <span class="scroll-dot-label">Certifications</span>
+    </button>
+    <button type="button" class="scroll-dot" data-target="passion" aria-label="Beyond Work">
+      <span class="scroll-dot-label">Beyond Work</span>
+    </button>
+    <button type="button" class="scroll-dot" data-target="contact" aria-label="Contact">
+      <span class="scroll-dot-label">Contact</span>
+    </button>
+  </aside>
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-eyebrow">
+          <span class="brand-dot" aria-hidden="true"></span>
+          AI Manager &middot; Walmart &amp; Independent AI Consultant
+        </div>
+
+        <h1>Shushank Shekhar</h1>
+        <h2><span>AI Manager</span> &amp; Data Scientist &middot; GenAI &amp; ML Systems</h2>
+        <p class="hero-sub">
+          ~6 years designing, scaling, and leading production AI platforms — from 8M+ document RAG semantic search and fine-tuned LLMs to demand forecasting, causal inference, and dynamic pricing.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#resume" class="btn-primary-ax">View Experience <i class="icofont-arrow-right"></i></a>
+          <a href="#projects" class="btn-ghost-ax">Explore Projects</a>
+          <a href="#contact" class="btn-ghost-ax">Get in Touch</a>
+          <div class="social-links ml-md-2">
+            <a href="https://github.com/shekhs" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="icofont-github"></i></a>
+            <a href="https://www.linkedin.com/in/mrss/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="icofont-linkedin"></i></a>
+            <a href="mailto:shushank.ss@gmail.com" aria-label="Email"><i class="icofont-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="hero-metric">
+            <strong>8M+ Files</strong>
+            <span>RAG Semantic Search &amp; QnA</span>
+          </div>
+          <div class="hero-metric">
+            <strong>0.96 Recall</strong>
+            <span>LLM Routing (6h &rarr; Seconds)</span>
+          </div>
+          <div class="hero-metric">
+            <strong>+35%</strong>
+            <span>Retention Lift via Anomaly ML</span>
+          </div>
+          <div class="hero-metric">
+            <strong>+22% ROI</strong>
+            <span>Causal Inference &amp; Pricing</span>
+          </div>
+        </div>
       </div>
 
+      <div class="text-center">
+        <a href="#about" class="scroll-cue">
+          <span class="scroll-mouse" aria-hidden="true"></span>
+          <span>Scroll to explore</span>
+        </a>
+      </div>
     </div>
-  </header><!-- End Header -->
+  </section>
 
   <!-- ======= About Section ======= -->
-  <section id="about" class="about">
-
-    <!-- ======= About Me ======= -->
-    <div class="about-me container">
-
-      <div class="section-title">
-        <h2>About Me</h2>
-        <!-- <p>Professionally, this is me...</p> -->
-      </div>
-
-      <div class="row">
-        <div class="col-lg-4" data-aos="fade-right">
-          <img src="assets/img/profile-ai.jpg" class="img-fluid about-portrait" alt="Shushank Shekhar">
+  <section id="about" class="content-section about-me">
+    <div class="container">
+      <div class="section-shell reveal">
+        <div class="section-title">
+          <h2>About</h2>
+          <p>Profile &amp; Core Capabilities</p>
         </div>
-        <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-          <h3>AI Manager &amp; Data Scientist | GenAI &amp; ML Consultant</h3>
+
+        <div class="row align-items-center">
+          <div class="col-lg-4 mb-4 mb-lg-0">
+            <div class="about-portrait-wrap">
+              <img src="assets/img/profile-ai.jpg" class="about-portrait" alt="Shushank Shekhar">
+            </div>
+          </div>
+
+          <div class="col-lg-8 content">
+            <h3>AI Manager &amp; Data Scientist | GenAI &amp; ML Consultant</h3>
+            <div class="row">
+              <div class="col-md-6">
+                <ul>
+                  <li><i class="icofont-rounded-right"></i> <strong>Current Role:</strong> AI Manager at Walmart</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Experience:</strong> ~6 Years (AI, ML &amp; Consulting)</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Location:</strong> Bengaluru, India</li>
+                </ul>
+              </div>
+              <div class="col-md-6">
+                <ul>
+                  <li><i class="icofont-rounded-right"></i> <strong>Education:</strong> M.Sc. in Data Science (LJMU &amp; IIIT-B)</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>Email:</strong> shushank.ss@gmail.com</li>
+                  <li><i class="icofont-rounded-right"></i> <strong>GitHub:</strong> <a href="https://github.com/shekhs" target="_blank" rel="noopener noreferrer">github.com/shekhs</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <p style="color: rgba(255,255,255,0.84); line-height: 1.7;">
+              I lead AI teams and build production Machine Learning, NLP, and Generative AI systems that deliver measurable business impact. At Walmart, I have progressed from Consultant Data Scientist to Data Scientist III to AI Manager — leading enterprise RAG search across 8M+ multi-format documents, automated LLM classification, retail forecasting, causal inference, and dynamic pricing. In parallel, I advise organizations as an Independent AI &amp; Data Science Consultant on LLM architecture, document intelligence, and MLOps strategy.
+            </p>
+
+            <div class="skill-tags">
+              <span class="skill-tag">LLMs &amp; RAG (GPT-4o, Gemma, Qwen)</span>
+              <span class="skill-tag">Milvus &amp; FAISS + BM25</span>
+              <span class="skill-tag">BERT, FastText &amp; LoRA</span>
+              <span class="skill-tag">Forecasting &amp; Price Elasticity</span>
+              <span class="skill-tag">Causal Inference &amp; A/B Testing</span>
+              <span class="skill-tag">MLOps, Cloud &amp; Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Metrics -->
+        <div class="counts">
+          <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+              <div class="count-box">
+                <i class="icofont-badge"></i>
+                <span data-count="6" data-suffix="+">6+</span>
+                <p>Years of Experience</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+              <div class="count-box">
+                <i class="icofont-database"></i>
+                <span data-count="8" data-suffix="M+">8M+</span>
+                <p>Files in Production RAG</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+              <div class="count-box">
+                <i class="icofont-chart-growth"></i>
+                <span data-count="35" data-suffix="%">35%</span>
+                <p>Retention Lift Delivered</p>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <div class="count-box">
+                <i class="icofont-license"></i>
+                <span data-count="12" data-suffix="+">12+</span>
+                <p>Certifications &amp; Honors</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Skills -->
+        <div class="skills">
           <div class="row">
             <div class="col-lg-6">
-              <ul>
-                <li><i class="icofont-rounded-right"></i> <strong>Current Role:</strong> AI Manager at Walmart</li>
-                <li><i class="icofont-rounded-right"></i> <strong>Experience:</strong> ~6 Years (AI, ML &amp; Consulting)</li>
-                <li><i class="icofont-rounded-right"></i> <strong>Location:</strong> Bengaluru, India</li>
-              </ul>
+              <div class="progress">
+                <span class="skill"><span>LLMs, RAG &amp; Vector Search (GPT-4o, Milvus, FAISS, BM25)</span> <i class="val">95%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="progress">
+                <span class="skill"><span>Python, SQL, Pandas &amp; SciPy</span> <i class="val">95%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="progress">
+                <span class="skill"><span>NLP &amp; Fine-Tuning (BERT, Gemma, Qwen, LoRA, FastText)</span> <i class="val">92%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="progress">
+                <span class="skill"><span>PyTorch, TensorFlow &amp; Computer Vision</span> <i class="val">88%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
             </div>
+
             <div class="col-lg-6">
+              <div class="progress">
+                <span class="skill"><span>Time Series Forecasting &amp; Price Elasticity</span> <i class="val">92%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="progress">
+                <span class="skill"><span>Causal Inference &amp; A/B Experimentation</span> <i class="val">90%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="progress">
+                <span class="skill"><span>MLOps, Drift Monitoring, Cloud &amp; Docker</span> <i class="val">88%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+              <div class="progress">
+                <span class="skill"><span>XGBoost, Anomaly Detection &amp; BI (Tableau, PowerBI)</span> <i class="val">92%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Resume / Experience Section ======= -->
+  <section id="resume" class="content-section resume">
+    <div class="container">
+      <div class="section-shell reveal">
+        <div class="section-title">
+          <h2>Experience &amp; Education</h2>
+          <p>Career Progression</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-6">
+            <h3 class="resume-title">Leadership &amp; Consulting</h3>
+
+            <div class="resume-item">
+              <h4>AI Manager &mdash; Walmart</h4>
+              <h5>March 2026 &ndash; Present</h5>
+              <p><em>Bengaluru, India &middot; At Walmart since Oct 2022</em></p>
               <ul>
-                <li><i class="icofont-rounded-right"></i> <strong>Education:</strong> M.Sc. in Data Science (LJMU &amp; IIIT-B)</li>
-                <li><i class="icofont-rounded-right"></i> <strong>Email:</strong> shushank.ss@gmail.com</li>
-                <li><i class="icofont-rounded-right"></i> <strong>GitHub:</strong> <a href="https://github.com/shekhs" target="_blank" rel="noopener noreferrer">github.com/shekhs</a></li>
+                <li>Lead a team deploying a production RAG semantic search and Q&amp;A platform for legal matters across <strong>8M+ multi-format files</strong> (txt, pdf, img, jpg, tif).</li>
+                <li>Implemented weighted vector + scalar search with <strong>Milvus DB and BM25</strong>, reducing drafting time from <strong>~7 hours to ~3 hours</strong>.</li>
+                <li>Fine-tuned and orchestrated internal LLMs including <strong>GPT-4, GPT-4o, Gemma, and Qwen</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Freelance AI &amp; Data Science Consultant</h4>
+              <h5>March 2020 &ndash; Present</h5>
+              <p><em>Independent Advisory &middot; Multiple Organizations</em></p>
+              <ul>
+                <li>Translate business goals into production ML, NLP, and GenAI architectures and technical roadmaps.</li>
+                <li>Design and deploy LLM, RAG, document intelligence, classification, prompt optimization, and evaluation workflows for engineering and executive stakeholders.</li>
+              </ul>
+            </div>
+
+            <h3 class="resume-title">Education &amp; Research</h3>
+
+            <div class="resume-item">
+              <h4>Master of Science, Data Science</h4>
+              <h5>2022 &ndash; 2024</h5>
+              <p><em>Liverpool John Moores University (2022&ndash;2024) &amp; IIIT Bengaluru (2022&ndash;2023)</em></p>
+              <ul>
+                <li>Masters Research: <em>Predictive Analysis of Retail Sales &mdash; Time series forecasting in turbulent times.</em></li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Bachelor of Engineering, ECE</h4>
+              <h5>2016 &ndash; 2020</h5>
+              <p><em>PES University, Bengaluru</em></p>
+              <ul>
+                <li>Research: <em>Quantum Dot based Circuit Switched Network for Digital Communication.</em></li>
               </ul>
             </div>
           </div>
-          <p>
-            AI Manager and Data Scientist with ~6 years of experience designing, deploying, and scaling production Machine Learning, NLP, and Generative AI systems. At Walmart, I lead teams building enterprise RAG platforms across 8M+ multi-format documents, automated LLM classification pipelines, demand forecasting, causal inference, and dynamic pricing. Alongside my leadership role, I advise organizations as an Independent AI &amp; Data Science Consultant on LLM architecture, document intelligence, and MLOps strategy.
-          </p>
-          <div class="skill-tags">
-            <span class="skill-tag">LLMs &amp; RAG (GPT-4o, Gemma, Qwen)</span>
-            <span class="skill-tag">Milvus &amp; FAISS + BM25</span>
-            <span class="skill-tag">BERT, FastText &amp; LoRA</span>
-            <span class="skill-tag">Forecasting &amp; Price Elasticity</span>
-            <span class="skill-tag">Causal Inference &amp; A/B Testing</span>
-            <span class="skill-tag">MLOps, Cloud &amp; Docker</span>
+
+          <div class="col-lg-6">
+            <h3 class="resume-title">Industry Track Record</h3>
+
+            <div class="resume-item">
+              <h4>Data Scientist III &mdash; Walmart</h4>
+              <h5>April 2024 &ndash; March 2026</h5>
+              <p><em>Bengaluru, India</em></p>
+              <ul>
+                <li>Deployed automated legal Outlook mail routing with PII masking and few-shot GPT-4 multi-label classification, achieving <strong>0.96 recall</strong> and cutting routing time from <strong>6 hours to seconds</strong>.</li>
+                <li>Built legal invoice adjudication models (<strong>BERT &amp; XGBoost</strong>) to approve, adjust, or reject third-party legal invoices with automated rejection reasoning.</li>
+                <li>Optimized high-throughput legal text classification using fine-tuned <strong>FastText, BERT, and XGBoost</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Data Scientist, Consultant &mdash; Walmart</h4>
+              <h5>October 2022 &ndash; April 2024</h5>
+              <p><em>Bengaluru, India</em></p>
+              <ul>
+                <li>Led forecasting delivery (sales, demand, footfall), achieving optimistic targets for three consecutive quarters with a <strong>14% sales improvement</strong>.</li>
+                <li>Applied <strong>causal inference</strong> models to isolate true campaign lift, boosting <strong>marketing ROI by 22%</strong>.</li>
+                <li>Developed <strong>Price Elasticity &amp; dynamic pricing</strong> models validated via A/B tests, targeting <strong>16% revenue boost</strong> and <strong>9% sales lift</strong>, alongside cloud MLOps drift management.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Consultant &mdash; Deloitte</h4>
+              <h5>November 2020 &ndash; October 2022</h5>
+              <p><em>Bengaluru, India</em></p>
+              <ul>
+                <li>Built anomaly detection and explainable classification models on incoming data streams to flag suspicious activity.</li>
+                <li>Delivered reliable end-user pipelines that increased <strong>user retention by 35%</strong>.</li>
+              </ul>
+            </div>
+
+            <div class="resume-item">
+              <h4>Earlier Engineering &amp; Data Science Internships</h4>
+              <h5>2018 &ndash; 2020</h5>
+              <p><em>General Electric &middot; IEEE Photonics Society &middot; Reliance Jio</em></p>
+              <ul>
+                <li>Built an AI-assisted human-machine UI at GE, quantum photonics communication simulations at IEEE, and Python ML sales insight models at Reliance Jio.</li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
-
-    </div><!-- End About Me -->
-
-    <!-- ======= Counts ======= -->
-    <div class="counts container">
-
-      <div class="row">
-
-        <div class="col-lg-3 col-md-6">
-          <div class="count-box">
-            <i class="icofont-badge"></i>
-            <span data-toggle="counter-up">6</span>
-            <p>Years of Experience</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-md-0">
-          <div class="count-box">
-            <i class="icofont-database"></i>
-            <span data-toggle="counter-up">8</span>
-            <p>Million+ Files in RAG Search</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-          <div class="count-box">
-            <i class="icofont-chart-growth"></i>
-            <span data-toggle="counter-up">35</span>
-            <p>% Retention Lift Delivered</p>
-          </div>
-        </div>
-
-        <div class="col-lg-3 col-md-6 mt-5 mt-lg-0">
-          <div class="count-box">
-            <i class="icofont-license"></i>
-            <span data-toggle="counter-up">12</span>
-            <p>Certifications &amp; Honors</p>
-          </div>
-        </div>
-
-      </div>
-
-    </div><!-- End Counts -->
-
-    <!-- ======= Skills  ======= -->
-    <div class="skills container">
-
-      <div class="section-title">
-        <h2>Skills</h2>
-      </div>
-
-      <div class="row skills-content">
-
-        <div class="col-lg-6">
-
-          <div class="progress">
-            <span class="skill">LLMs, RAG &amp; Vector Search (GPT-4o, Milvus, FAISS, BM25) <i class="val">95%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Python, SQL, Pandas &amp; SciPy <i class="val">95%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">NLP &amp; Fine-Tuning (BERT, Gemma, Qwen, LoRA, FastText) <i class="val">92%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">PyTorch, TensorFlow &amp; Computer Vision <i class="val">88%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="col-lg-6">
-
-          <div class="progress">
-            <span class="skill">Time Series Forecasting &amp; Price Elasticity <i class="val">92%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">Causal Inference &amp; A/B Experimentation <i class="val">90%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">MLOps, Drift Monitoring, Cloud &amp; Docker <i class="val">88%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-          <div class="progress">
-            <span class="skill">XGBoost, Anomaly Detection &amp; BI (Tableau, PowerBI) <i class="val">92%</i></span>
-            <div class="progress-bar-wrap">
-              <div class="progress-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div><!-- End Skills -->
-
-    <!-- ======= Interests ======= -->
-    <div class="interests container">
-
-      <div class="section-title">
-        <h2>Interests</h2>
-      </div>
-
-      <div class="row">
-       <div class="col-lg-3 col-md-4">
-          <div class="icon-box">
-            <i class="icofont-newspaper" style="color: #ffbb2c;"></i>
-            <h3>Reading</h3>
-          </div>
-        </div>
-       
-        
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="icofont-light-bulb" style="color: #e80368;"></i>
-            <h3>Artificial Intelligence</h3>
-          </div>
-        </div>
-        
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="icofont-tennis" style="color: #47aeff;"></i>
-            <h3>Playing Tennis</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4 mt-md-0">
-          <div class="icon-box">
-            <i class="icofont-airplane" style="color: #ffa76e;"></i>
-            <h3>Travelling</h3>
-          </div>
-        </div>
-        <div class="col-lg-3 col-md-4 mt-4">
-          <div class="icon-box">
-            <i class="icofont-music-notes" style="color: #11dbcf;"></i>
-            <h3>Poetry</h3>
-          </div>
-        </div>
-      </div>
-
-    </div><!-- End Interests -->
-
-   
-
-  </section><!-- End About Section -->
-
-  <!-- ======= Resume Section ======= -->
-  <section id="resume" class="resume">
-    <div class="container">
-
-      <div class="section-title">
-        <h2>Resume</h2>
-        <!-- <p>Check My Resume</p> -->
-      </div>
-
-      <div class="row">
-        <div class="col-lg-6">
-          <h3 class="resume-title">Summary</h3>
-          <div class="resume-item pb-0">
-            <h4>Shushank Shekhar</h4>
-            <p><em>AI Manager and Data Scientist with ~6 years of experience delivering scalable ML, NLP, GenAI, RAG, forecasting, and causal inference solutions across enterprise retail and consulting engagements.</em></p>
-            <ul>
-              <li>Bengaluru, India</li>
-              <li>shushank.ss@gmail.com</li>
-            </ul>
-          </div>
-
-          <h3 class="resume-title">Education</h3>
-          <div class="resume-item">
-            <h4>Master of Science, Data Science</h4>
-            <h5>2022 - 2024</h5>
-            <p><em>Liverpool John Moores University (2022–2024) &amp; IIIT Bengaluru (2022–2023)</em></p>
-            <p>Masters Research: <em>Predictive Analysis of Retail Sales — Time series forecasting in turbulent times.</em></p>
-          </div>
-
-          <div class="resume-item">
-            <h4>Bachelor of Engineering, ECE</h4>
-            <h5>2016 - 2020</h5>
-            <p><em>PES University, Bengaluru, Karnataka</em></p>
-            <p>Undergraduate Research: <em>Quantum Dot based Circuit Switched Network for Digital Communication.</em></p>
-          </div>
-
-          <h3 class="resume-title">Independent Consulting</h3>
-          <div class="resume-item">
-            <h4>Freelance AI &amp; Data Science Consultant</h4>
-            <h5>March 2020 - Present</h5>
-            <p><em>Multiple Organizations</em></p>
-            <ul>
-              <li>Translate business requirements into production ML, NLP, and GenAI architectures and technical recommendations.</li>
-              <li>Design and deliver LLM, RAG, document intelligence, classification, prompt optimization, and evaluation workflows for cross-functional stakeholders.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="col-lg-6">
-          <h3 class="resume-title">Professional Experience</h3>
-
-          <div class="resume-item">
-            <h4>AI Manager &mdash; Walmart</h4>
-            <h5>March 2026 - Present</h5>
-            <p><em>Bengaluru, Karnataka (At Walmart since Oct 2022)</em></p>
-            <ul>
-              <li>Lead a team deploying a production RAG semantic search and Q&amp;A platform for legal matters across <strong>8M+ multi-format files</strong> (txt, pdf, img, jpg, tif).</li>
-              <li>Implemented weighted vector + scalar retrieval using <strong>Milvus DB and BM25</strong>, cutting drafting time from <strong>~7 hours to ~3 hours</strong>.</li>
-              <li>Fine-tuned and orchestrated internal LLMs including <strong>GPT-4, GPT-4o, Gemma, and Qwen</strong>.</li>
-            </ul>
-          </div>
-
-          <div class="resume-item">
-            <h4>Data Scientist III &mdash; Walmart</h4>
-            <h5>April 2024 - March 2026</h5>
-            <p><em>Bengaluru, Karnataka</em></p>
-            <ul>
-              <li>Deployed automated legal Outlook mail routing using PII masking and few-shot GPT-4 multi-label classification, achieving <strong>0.96 recall</strong> and cutting routing time from <strong>6 hours to seconds</strong>.</li>
-              <li>Built legal invoice adjudication models (<strong>BERT &amp; XGBoost</strong>) to approve, adjust, or reject third-party invoices with automated rejection reasoning.</li>
-              <li>Optimized high-speed legal document classification pipelines using fine-tuned <strong>FastText, BERT, and XGBoost</strong>.</li>
-            </ul>
-          </div>
-
-          <div class="resume-item">
-            <h4>Data Scientist, Consultant &mdash; Walmart</h4>
-            <h5>October 2022 - April 2024</h5>
-            <p><em>Bengaluru, Karnataka</em></p>
-            <ul>
-              <li>Led forecasting delivery (sales, demand, footfall), beating targets for three consecutive quarters with a <strong>14% sales improvement</strong>.</li>
-              <li>Applied <strong>causal inference</strong> to quantify true marketing campaign impact, boosting <strong>ROI by 22%</strong>.</li>
-              <li>Built <strong>Price Elasticity &amp; dynamic pricing</strong> models validated with A/B tests, targeting <strong>16% revenue boost</strong> and <strong>9% sales lift</strong>; managed cloud MLOps and drift monitoring.</li>
-            </ul>
-          </div>
-
-          <div class="resume-item">
-            <h4>Consultant &mdash; Deloitte</h4>
-            <h5>November 2020 - October 2022</h5>
-            <p><em>Bengaluru, Karnataka</em></p>
-            <ul>
-              <li>Built real-time anomaly detection and explainable classification models on incoming data streams to flag suspicious activity.</li>
-              <li>Delivered seamless end-user experiences that increased <strong>user retention by 35%</strong>.</li>
-            </ul>
-          </div>
-
-          <div class="resume-item">
-            <h4>Earlier Engineering &amp; Data Science Internships</h4>
-            <h5>2018 - 2020</h5>
-            <p><em>General Electric &middot; IEEE Photonics Society &middot; Reliance Jio</em></p>
-            <ul>
-              <li>Engineered AI-powered human-machine UI (GE), quantum photonics simulations (IEEE), and Python ML sales insights (Reliance Jio).</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
     </div>
-  </section><!-- End Resume Section -->
+  </section>
 
   <!-- ======= Projects Section ======= -->
-  <section id="projects" class="services">
+  <section id="projects" class="content-section">
     <div class="container">
+      <div class="section-shell reveal">
+        <div class="section-title">
+          <h2>Projects</h2>
+          <p>Featured Open Source &amp; Applied AI</p>
+        </div>
 
-      <div class="section-title">
-        <h2>Projects</h2>
-        <p>Featured Open Source &amp; Applied AI Work</p>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="genai">GenAI, Voice &amp; Tools</button>
+          <button type="button" class="filter-btn" data-filter="cv">Computer Vision &amp; DL</button>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 project-col" data-category="genai">
+            <div class="project-card">
+              <div>
+                <h4><a href="https://github.com/shekhs/alphaxiv-automate" target="_blank" rel="noopener noreferrer">alphaXiv Scroll Automate</a></h4>
+                <p>Hands-free fullscreen landscape macOS launcher, unseen-first feed shuffle, auto-scroll, and on-device SFSpeechRecognizer voice controller for alphaXiv paper explainers in Brave.</p>
+              </div>
+              <div class="project-meta">Objective-C &middot; Node.js (CDP) &middot; JS/CSS</div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 project-col" data-category="genai">
+            <div class="project-card">
+              <div>
+                <h4><a href="https://github.com/shekhs/dual-audio" target="_blank" rel="noopener noreferrer">Dual Audio Router</a></h4>
+                <p>Manifest V3 Brave/Chrome extension capturing audible tabs via chrome.tabCapture and routing each tab simultaneously to a different Bluetooth or speaker output device.</p>
+              </div>
+              <div class="project-meta">Chrome MV3 &middot; Web Audio &middot; Offscreen API</div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 project-col" data-category="genai">
+            <div class="project-card">
+              <div>
+                <h4><a href="https://github.com/shekhs/gpt-triton" target="_blank" rel="noopener noreferrer">GPT-Triton</a></h4>
+                <p>Exploration of Transformer / GPT inference acceleration and custom GPU kernels implemented with Triton and PyTorch.</p>
+              </div>
+              <div class="project-meta">Python &middot; PyTorch &middot; Triton</div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 project-col" data-category="cv">
+            <div class="project-card">
+              <div>
+                <h4><a href="https://github.com/shekhs/Gesture-Recognition-for-SMART-TVs" target="_blank" rel="noopener noreferrer">Gesture Recognition for Smart TVs</a></h4>
+                <p>Deep-learning computer vision pipeline recognizing real-time hand gestures for intuitive, touchless Smart TV control.</p>
+              </div>
+              <div class="project-meta">Python &middot; Deep Learning &middot; Computer Vision</div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 project-col" data-category="cv">
+            <div class="project-card">
+              <div>
+                <h4><a href="https://github.com/shekhs/Eye-for-the-Blind-Image-to-Speech" target="_blank" rel="noopener noreferrer">Eye for the Blind (Image-to-Speech)</a></h4>
+                <p>Assistive AI pipeline pairing CNN+LSTM visual captioning with text-to-speech synthesis to narrate real-world scenes aloud.</p>
+              </div>
+              <div class="project-meta">PyTorch / TensorFlow &middot; NLP &middot; TTS</div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 project-col" data-category="cv">
+            <div class="project-card">
+              <div>
+                <h4><a href="https://github.com/shekhs/Disease-Detection-on-ISIC-Dataset" target="_blank" rel="noopener noreferrer">Disease Detection (ISIC Dataset)</a></h4>
+                <p>Multi-class dermatological image classification model trained on the ISIC skin lesion dataset for clinical decision support.</p>
+              </div>
+              <div class="project-meta">Python &middot; CNNs &middot; Medical Imaging</div>
+            </div>
+          </div>
+        </div>
       </div>
-
-      <div class="row">
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="project-card">
-            <div>
-              <h4><a href="https://github.com/shekhs/alphaxiv-automate" target="_blank" rel="noopener noreferrer">alphaXiv Scroll Automate</a></h4>
-              <p>Hands-free fullscreen landscape macOS launcher, unseen-first feed shuffle, auto-scroll, and on-device SFSpeechRecognizer voice controller for alphaXiv paper explainers in Brave.</p>
-            </div>
-            <div class="project-meta">Objective-C &middot; Node.js (CDP) &middot; JS/CSS</div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="project-card">
-            <div>
-              <h4><a href="https://github.com/shekhs/dual-audio" target="_blank" rel="noopener noreferrer">Dual Audio Router</a></h4>
-              <p>Manifest V3 Brave/Chrome extension that captures audible tabs via chrome.tabCapture and routes each tab simultaneously to a different Bluetooth or speaker output device.</p>
-            </div>
-            <div class="project-meta">Chrome MV3 &middot; Web Audio &middot; Offscreen API</div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="project-card">
-            <div>
-              <h4><a href="https://github.com/shekhs/Gesture-Recognition-for-SMART-TVs" target="_blank" rel="noopener noreferrer">Gesture Recognition for Smart TVs</a></h4>
-              <p>Deep-learning computer vision pipeline recognizing hand gestures in real time for touchless Smart TV control.</p>
-            </div>
-            <div class="project-meta">Python &middot; Deep Learning &middot; Computer Vision</div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="project-card">
-            <div>
-              <h4><a href="https://github.com/shekhs/Eye-for-the-Blind-Image-to-Speech" target="_blank" rel="noopener noreferrer">Eye for the Blind (Image-to-Speech)</a></h4>
-              <p>Assistive AI pipeline combining CNN+LSTM image captioning with text-to-speech synthesis to describe scenes aloud.</p>
-            </div>
-            <div class="project-meta">PyTorch / TensorFlow &middot; NLP &middot; TTS</div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="project-card">
-            <div>
-              <h4><a href="https://github.com/shekhs/Disease-Detection-on-ISIC-Dataset" target="_blank" rel="noopener noreferrer">Disease Detection (ISIC Dataset)</a></h4>
-              <p>Multi-class dermatological image classification model trained on the ISIC skin lesion dataset.</p>
-            </div>
-            <div class="project-meta">Python &middot; CNNs &middot; Medical Imaging</div>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="project-card">
-            <div>
-              <h4><a href="https://github.com/shekhs/gpt-triton" target="_blank" rel="noopener noreferrer">GPT-Triton</a></h4>
-              <p>Exploration of Transformer / GPT inference acceleration and custom GPU kernels using Triton.</p>
-            </div>
-            <div class="project-meta">Python &middot; PyTorch &middot; Triton</div>
-          </div>
-        </div>
-      </div>
-
     </div>
-  </section><!-- End Projects Section -->
-  
-  <!-- Start Certifications Section-->
-  <section id="certifications" class="certifications">
+  </section>
+
+  <!-- ======= Certifications Section ======= -->
+  <section id="certifications" class="content-section">
     <div class="container">
-
-      <div class="section-title">
-        <h2>Certifications</h2>
-        <h7>Click on any name to see the certificates.</h7>
-      </div>
-
-      <div class="row">
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4>AWS Certified Cloud Practitioner</h4>
-            <p>Issued by Amazon Web Services (AWS).</p>
-          </div>
+      <div class="section-shell reveal">
+        <div class="section-title">
+          <h2>Certifications</h2>
+          <p>Cloud, Security &amp; Machine Learning Credentials</p>
         </div>
 
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4>Google Data Analytics Professional</h4>
-            <p>Issued by Google via Coursera.</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4>Certificate of Cloud Security Knowledge v.4</h4>
-            <p>Issued by Cloud Security Alliance (CSA).</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://www.youracclaim.com/badges/914f0954-d21e-4e20-bcf2-a9a3d8057d3d/linked_in_profile" target="_blank" rel="noopener noreferrer">Data Science Orientation</a></h4>
-            <p>Issued by Coursera,
-              authorized by IBM.</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
-          <div class="icon-box">
-              <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://google.qwiklabs.com/public_profiles/6c6c3fd3-b12d-4d5b-90f5-db3793467d0f">Machine Learning on Google Cloud</a></h4>
-            <p>Issued by QuickLabs, autorised by Google Cloud Platform</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://drive.google.com/file/d/1Ks0aaCpGXX75hlB-bp4BM1s-fuJ0hOe6/view">GCP: Core Infrastructure</a></h4>
-            <p>Authorized by Google Cloud and offered through Coursera </p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://drive.google.com/file/d/1eUdWT-LSw34_9H2i4iHJZvw7kwufQFAo/view">GCP: Big Data and Machine Learning Fundamentals</a></h4>
-            <p>authorized by Google Cloud and offered through Coursera</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://drive.google.com/file/d/1tDIuOfN262TmjudKcUO-qspps_TtkjJR/view?usp=sharing">Cloud Computing</a></h4>
-            <p>authorized by IIT Kharagpur and offered through NPTEL</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://drive.google.com/file/d/16CPABc59LH88JAhW5xVlnoQNZaZGpriw/view">Advanced Python Programming</a></h4>
-            <p>authorized by IIT Madras and offered through NPTEL</p>
-          </div>
-        </div>
-          
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://drive.google.com/file/d/1NWCRp7fHes771H2V9aIpAsM3dwplGvXZ/view?usp=sharing">Smart India Hackathon Participation</a></h4>
-            <p>MHRD, India.</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://drive.google.com/file/d/1JRBAw80XAFpzQlGJHFi-n9A0_5ccxkAF/view?usp=sharing">Structuring Machine Learning Projects</a></h4>
-            <p>authorized by deeplearning.ai and offered through
-              Coursera</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-            <div class="icon"><i class="icofont-certificate-alt-1"></i></div>
-            <h4><a href="https://drive.google.com/file/d/1oG43dxlH6MlJGBoB6NbJgIPovKdnURAH/view?usp=sharing">Neural Networks and Deep Learning</a></h4>
-            <p>authorized by deeplearning.ai and offered through
-              Coursera.</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 d-flex align-items-stretch mt-4">
-          <div class="icon-box">
-           
-            
-            <h3>And many more yet to come...</h3>
-            <h3>As, I've not stopped learning and never will. ;)</h3>
-            
+        <div class="row">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+            <div class="cert-card">
+              <span class="cert-icon"><i class="icofont-certificate-alt-1"></i></span>
+              <h4>AWS Certified Cloud Practitioner</h4>
+              <p>Amazon Web Services (AWS)</p>
             </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+            <div class="cert-card">
+              <span class="cert-icon"><i class="icofont-certificate-alt-1"></i></span>
+              <h4>Google Data Analytics Professional</h4>
+              <p>Google &middot; Coursera</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+            <div class="cert-card">
+              <span class="cert-icon"><i class="icofont-certificate-alt-1"></i></span>
+              <h4>Certificate of Cloud Security Knowledge v.4</h4>
+              <p>Cloud Security Alliance (CSA)</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+            <div class="cert-card">
+              <span class="cert-icon"><i class="icofont-certificate-alt-1"></i></span>
+              <h4><a href="https://drive.google.com/file/d/1oG43dxlH6MlJGBoB6NbJgIPovKdnURAH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Neural Networks and Deep Learning</a></h4>
+              <p>DeepLearning.AI &middot; Coursera</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+            <div class="cert-card">
+              <span class="cert-icon"><i class="icofont-certificate-alt-1"></i></span>
+              <h4><a href="https://drive.google.com/file/d/1JRBAw80XAFpzQlGJHFi-n9A0_5ccxkAF/view?usp=sharing" target="_blank" rel="noopener noreferrer">Structuring Machine Learning Projects</a></h4>
+              <p>DeepLearning.AI &middot; Coursera</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
+            <div class="cert-card">
+              <span class="cert-icon"><i class="icofont-certificate-alt-1"></i></span>
+              <h4><a href="https://drive.google.com/file/d/1eUdWT-LSw34_9H2i4iHJZvw7kwufQFAo/view" target="_blank" rel="noopener noreferrer">GCP: Big Data &amp; ML Fundamentals</a></h4>
+              <p>Google Cloud &middot; Coursera</p>
+            </div>
+          </div>
         </div>
       </div>
-
     </div>
-  </section><!-- End Services Section -->
+  </section>
+
+  <!-- ======= Beyond Work / Passion Section ======= -->
+  <section id="passion" class="content-section">
+    <div class="container">
+      <div class="section-shell reveal">
+        <div class="section-title">
+          <h2>Beyond Work</h2>
+          <p>Passions &amp; Perspectives</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 mb-lg-0">
+            <div class="passion-card">
+              <i class="icofont-airplane"></i>
+              <h3>Travelling</h3>
+              <p>Drawn to landscapes that reset perspective &mdash; misty high-altitude mountain trails above the clouds, tranquil coastal horizons at dusk, timeless architectural heritage, and vibrant cultural cities full of untold stories.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4 mb-lg-0">
+            <div class="passion-card">
+              <i class="icofont-book"></i>
+              <h3>Reading</h3>
+              <p>Avid reader of ideas that sharpen judgment &mdash; artificial intelligence and cognitive science, behavioral economics, decision theory, systems leadership, biographies of builders, and speculative science fiction.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="passion-card">
+              <i class="icofont-quill-pen"></i>
+              <h3>Poetry</h3>
+              <p>Appreciating distilled thought and rhythm &mdash; exploring verse that captures clarity, human resilience, and quiet observation beyond numbers and code.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ======= Contact Section ======= -->
-  <section id="contact" class="contact">
+  <section id="contact" class="content-section">
     <div class="container">
+      <div class="section-shell reveal">
+        <div class="section-title">
+          <h2>Contact</h2>
+          <p>Let's Connect</p>
+        </div>
 
-      <div class="section-title">
-        <h2>Contact</h2>
-        <!-- <p>Contact Me</p> -->
+        <div class="row">
+          <div class="col-md-6 d-flex align-items-stretch mb-4">
+            <div class="contact-card">
+              <span class="contact-icon"><i class="bx bx-envelope"></i></span>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:shushank.ss@gmail.com">shushank.ss@gmail.com</a></p>
+                <button type="button" id="copy-email-btn" class="copy-email-btn">Copy email</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 d-flex align-items-stretch mb-4">
+            <div class="contact-card">
+              <span class="contact-icon"><i class="bx bx-share-alt"></i></span>
+              <div>
+                <h3>Profiles</h3>
+                <div class="social-links mt-2">
+                  <a href="https://github.com/shekhs" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="icofont-github"></i></a>
+                  <a href="https://www.linkedin.com/in/mrss/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="icofont-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 d-flex align-items-stretch mb-4 mb-md-0">
+            <div class="contact-card">
+              <span class="contact-icon"><i class="bx bx-map"></i></span>
+              <div>
+                <h3>Location</h3>
+                <p>Bengaluru, Karnataka, India</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 d-flex align-items-stretch">
+            <div class="contact-card">
+              <span class="contact-icon"><i class="bx bx-briefcase"></i></span>
+              <div>
+                <h3>Leadership &amp; Advisory</h3>
+                <p>AI Manager at Walmart &middot; Independent AI &amp; ML Consultant</p>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-
-      <div class="row mt-2">
-
-        <div class="col-md-6 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-map"></i>
-            <h3>My Address</h3>
-            <p>Bengaluru, Karnataka</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 mt-md-0 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-share-alt"></i>
-            <h3>Social Profiles</h3>
-            <div class="social-links">
-       
-        <a href="https://github.com/shekhs" target="_blank" class="github"><i class="icofont-github"></i></a>
-        <a href="https://www.linkedin.com/in/mrss/" target="_blank" class="linkedin"><i class="icofont-linkedin"></i></a>
-      </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-envelope"></i>
-            <h3><a href="mailto:shushank.ss@gmail.com">Email Me</a></h3>
-
-            <p>shushank.ss@gmail.com</p>
-          </div>
-        </div>
-
-        <div class="col-md-6 mt-4 d-flex align-items-stretch">
-          <div class="info-box">
-            <i class="bx bx-briefcase"></i>
-            <h3>Leadership &amp; Consulting</h3>
-            <p>AI Manager at Walmart &middot; Independent AI/ML Consultant</p>
-          </div>
-        </div>
-       
-      </div>
-
-      
-      
-
     </div>
-  </section><!-- End Contact Section -->
+  </section>
 
+  <button type="button" id="back-to-top" aria-label="Back to top">
+    <i class="icofont-arrow-up"></i>
+  </button>
 
-<!------------------------------------------------------------------------->
-  <!-- ======= Passion Section ======= -->
-  <section id="passion" class="services">
+  <footer class="site-footer">
     <div class="container">
-
-      <div class="section-title">
-        <h2>Beyond Work</h2>
-        <p>Passions &amp; Perspectives</p>
-      </div>
-
-      <div class="row">
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="passion-card">
-            <i class="icofont-airplane"></i>
-            <h3>Travelling</h3>
-            <p>Drawn to landscapes that reset perspective &mdash; misty mountain passes above the clouds, quiet coastal horizons at dusk, centuries-old architectural heritage, and vibrant cultural cities full of untold stories.</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="passion-card">
-            <i class="icofont-book"></i>
-            <h3>Reading</h3>
-            <p>Avid reader of ideas that sharpen judgment &mdash; artificial intelligence and cognitive science, behavioral economics, decision theory, systems leadership, biographies of builders, and speculative science fiction.</p>
-          </div>
-        </div>
-
-        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mb-4">
-          <div class="passion-card">
-            <i class="icofont-quill-pen"></i>
-            <h3>Poetry</h3>
-            <p>Appreciating distilled thought and rhythm &mdash; exploring verse that captures clarity, human resilience, and quiet observation beyond numbers and code.</p>
-          </div>
-        </div>
-
-      </div>
-
+      <a href="https://github.com/shekhs" target="_blank" rel="noopener noreferrer">Shushank Shekhar</a> &middot;
+      <a href="https://www.linkedin.com/in/mrss/" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot;
+      Bengaluru, India
     </div>
-  </section><!-- End Passion Section -->
+  </footer>
 
-  <div class="credits">
-    <a href="https://github.com/shekhs" target="_blank" rel="noopener noreferrer">Shushank Shekhar</a> &middot; <a href="https://www.linkedin.com/in/mrss/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-  </div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/jquery/jquery.min.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-  <script src="assets/vendor/counterup/counterup.min.js"></script>
-  <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/venobox/venobox.min.js"></script>
-
-  <!-- Template Main JS File -->
+  <!-- Main JS -->
   <script src="assets/js/main.js"></script>
-
 </body>
 
 </html>
-
-
-
-
-
